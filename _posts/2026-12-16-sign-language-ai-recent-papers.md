@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Sign Language & AI – Recent Papers (December 16, 2026)"
-date: 2026-12-16 00:52:18 +0000
+date: 2026-12-16 15:44:25 +0000
 categories: [sign-language, ai]
 tags: [sign-language, AI, ASL, research]
 paper_count: 8
@@ -289,7 +289,7 @@ paper_catalog_json: >-
 
 This digest compiles recent arXiv publications on sign-language translation, recognition, and related gesture research. The content is structured to make it easy to browse by task or venue.
 
-*Generated on December 16, 2026 at 00:52 UTC with 8 papers.*
+*Generated on December 16, 2026 at 15:44 UTC with 8 papers.*
 
 ### Source snapshot
 <table class="snapshot-table">
